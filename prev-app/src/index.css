@@ -1,0 +1,15 @@
+
+
+
+.mark{
+    background-color: antiquewhite;
+    /* text-align: center; */
+    padding: 30px;
+    width: 100%;
+  
+}
+.NaveStyle{
+     list-style: none;
+     display: flex;
+    
+}

@@ -1,0 +1,30 @@
+
+
+[
+  {
+    "id": 1,
+    "productCode": "PRD-1001",
+    "price": 1200
+  },
+  {
+    "id": 2,
+    "productCode": "PRD1002",
+    "price": 850
+  },
+  {
+    "id": 3,
+    "productCode": "PRD-1003",
+    "price": 1500
+  },
+  {
+    "id": 4,
+    "productCode": "PRD-1004",
+    "price": 999
+  },
+  {
+    "id": 5,
+    "productCode": "PRD-1005",
+    "price": 2000
+  }
+]
+

@@ -1,0 +1,49 @@
+
+
+[
+  {
+    "id": 1,
+    "name": "Aqua Fresh Bottle",
+    "capacity": "1 Liter",
+    "color": "Blue",
+    "price": 120,
+    "stock": 15,
+    "image": "https://i.ibb.co/0JmG5sY/bottle1.png"
+  },
+  {
+    "id": 2,
+    "name": "Crystal Clear Bottle",
+    "capacity": "750 ml",
+    "color": "Green",
+    "price": 150,
+    "stock": 10,
+    "image": "https://i.ibb.co/6rq5ZfS/bottle2.png"
+  },
+  {
+    "id": 3,
+    "name": "Steel Pro Bottle",
+    "capacity": "500 ml",
+    "color": "Silver",
+    "price": 260,
+    "stock": 20,
+    "image": "https://i.ibb.co/4Nqkqhw/bottle3.png"
+  },
+  {
+    "id": 4,
+    "name": "Smart Sport Bottle",
+    "capacity": "1.2 Liter",
+    "color": "Red",
+    "price": 180,
+    "stock": 8,
+    "image": "https://i.ibb.co/0FpFtPp/bottle4.png"
+  },
+  {
+    "id": 5,
+    "name": "Kids Water Bottle",
+    "capacity": "600 ml",
+    "color": "Yellow",
+    "price": 140,
+    "stock": 12,
+    "image": "https://i.ibb.co/5cwrnRy/bottle5.png"
+  }
+]
